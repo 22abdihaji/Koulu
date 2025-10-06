@@ -1,0 +1,4 @@
+git add text.txt
+git commit -m "first commit"
+
+
